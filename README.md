@@ -1,6 +1,6 @@
 # Sqube apps
 
-Free Android apps by [Sqube Groups](https://github.com/Sqube-Groups). No ads, no account, no tracking. They are not on Google Play yet, so you can download them here.
+Free Android apps by [Sqube](https://sqube.in/apps/). No ads, no account, no tracking. They are not on Google Play yet, so you can download them here.
 
 | | App | What it does | Download |
 | --- | --- | --- | --- |
