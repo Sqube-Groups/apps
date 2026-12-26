@@ -1,6 +1,6 @@
 # Sqube apps
 
-Free Android apps by [Sqube](https://sqube.in/apps/). No ads, no account, no tracking. They are not on Google Play yet, so you can download them here.
+Free Android apps by [Sqube](https://sqube.in/apps/). No ads, no tracking, and no account needed. They are not on Google Play yet, so you can download them here.
 
 | | App | What it does | Download |
 | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Free Android apps by [Sqube](https://sqube.in/apps/). No ads, no account, no tra
 | <img src="icons/dhruva.png" width="56" alt=""> | **[Dhruva](https://github.com/Sqube-Groups/Dhruva)** 1.0 | A clear, smooth compass with true north. Works without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/dhruva-1.0/dhruva-1.0.apk) (0.2 MB) |
 | <img src="icons/ludo.png" width="56" alt=""> | **[Ludo](https://github.com/Sqube-Groups/ludo)** 1.5.1 | Classic Ludo against the computer or with friends on one phone. Works without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/ludo-1.5.1/ludo-1.5.1.apk) (0.9 MB) |
 | <img src="icons/pagade.png" width="56" alt=""> | **[Pagade](https://github.com/Sqube-Groups/pagade)** 1.2.1 | Four traditional Indian board games in 11 languages. Work without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/pagade-1.2.1/pagade-1.2.1.apk) (4.6 MB) |
+| <img src="icons/ispit.png" width="56" alt=""> | **[Ispit](https://ispit.sqube.in)** 1.0 | Family rummy online: Secret 7, Open Card and Rummy 13, with talking and a score counter, in 11 languages | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/ispit-1.0/ispit-1.0.apk) (0.1 MB) |
 
 ## How to install
 
@@ -24,7 +25,7 @@ Google Play Protect may say that it doesn't know the app. That is normal for app
 - To update, download the new version and open it. Your data stays.
 - If you have Mock Location 1.0, Reach Alarm 1.1, Ludo 1.4, Pagade 1.1 or older, the new version installs as a separate app. Remove the old one when you no longer need it.
 - When an app comes to Google Play, you may have to remove this version first.
-- Found a problem? Open an issue in the app's own repository, linked in the table.
+- Found a problem? Open an issue in the app's own repository, linked in the table. For Ispit, write to hello@sqube.in.
 
 ## Check a download
 
@@ -37,4 +38,5 @@ SHA-256 of each file:
 2ed0dcb46af287cfa3f557f4fab6b821249ed0999b357ebc746188f3fcbac397  sthala-1.1.apk
 cd4d31557fc88699140cd4d2552060e62219adc56a69d708499ecea1d67e1fc2  ludo-1.5.1.apk
 7826b12bac283257bc6c084d827785c0c13fe20c156a97ed7fb1f4a25b0a6d24  pagade-1.2.1.apk
+27aac687ab511e1ef955c33d22c3ae491a618ba89087d1e97d6cd1f71e5a23ff  ispit-1.0.apk
 ```
