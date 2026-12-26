@@ -8,8 +8,8 @@ Free Android apps by [Sqube Groups](https://github.com/Sqube-Groups). No ads, no
 | <img src="icons/reach-alarm.png" width="56" alt=""> | **[Reach Alarm](https://github.com/Sqube-Groups/ReachAlarm)** 1.2 | Wakes you before your bus or train stop, and reminds you at places | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/reach-alarm-1.2/reach-alarm-1.2.apk) (25.7 MB) |
 | <img src="icons/sthala.png" width="56" alt=""> | **[Sthala](https://github.com/Sqube-Groups/Sthala)** 1.1 | Camera that writes the place, address, DIGIPIN, date and your note on photos (Android 10 or newer) | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/sthala-1.1/sthala-1.1.apk) (4.0 MB) |
 | <img src="icons/dhruva.png" width="56" alt=""> | **[Dhruva](https://github.com/Sqube-Groups/Dhruva)** 1.0 | A clear, smooth compass with true north. Works without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/dhruva-1.0/dhruva-1.0.apk) (0.2 MB) |
-| <img src="icons/ludo.png" width="56" alt=""> | **[Ludo](https://github.com/Sqube-Groups/ludo)** 1.5 | Classic Ludo against the computer or with friends on one phone. Works without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/ludo-1.5/ludo-1.5.apk) (0.9 MB) |
-| <img src="icons/pagade.png" width="56" alt=""> | **[Pagade](https://github.com/Sqube-Groups/pagade)** 1.2 | Four traditional Indian board games in 11 languages. Work without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/pagade-1.2/pagade-1.2.apk) (4.6 MB) |
+| <img src="icons/ludo.png" width="56" alt=""> | **[Ludo](https://github.com/Sqube-Groups/ludo)** 1.5.1 | Classic Ludo against the computer or with friends on one phone. Works without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/ludo-1.5.1/ludo-1.5.1.apk) (0.9 MB) |
+| <img src="icons/pagade.png" width="56" alt=""> | **[Pagade](https://github.com/Sqube-Groups/pagade)** 1.2.1 | Four traditional Indian board games in 11 languages. Work without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/pagade-1.2.1/pagade-1.2.1.apk) (4.6 MB) |
 
 ## How to install
 
@@ -35,6 +35,6 @@ SHA-256 of each file:
 79717aa53cbac8997e8b76c53c002fa3880fa302e1d38b0a08a1d4b53dd92560  reach-alarm-1.2.apk
 1c9a931ab186511d9f49516a5190d08c2d346feae9b39f379574f8edbf0f46ac  dhruva-1.0.apk
 2ed0dcb46af287cfa3f557f4fab6b821249ed0999b357ebc746188f3fcbac397  sthala-1.1.apk
-57f2224c4cb58629ddbf62847987515b098fead74b154a1e247c3be407a8fb26  ludo-1.5.apk
-1674667e3f69ffdec64cdb7ebf34a9ac34d819c74e1955501c4db8044ac729e3  pagade-1.2.apk
+cd4d31557fc88699140cd4d2552060e62219adc56a69d708499ecea1d67e1fc2  ludo-1.5.1.apk
+7826b12bac283257bc6c084d827785c0c13fe20c156a97ed7fb1f4a25b0a6d24  pagade-1.2.1.apk
 ```
