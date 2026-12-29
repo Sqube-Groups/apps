@@ -11,6 +11,7 @@ Free Android apps by [Sqube](https://sqube.in/apps/). No ads, no tracking, and n
 | <img src="icons/ludo.png" width="56" alt=""> | **[Ludo](https://github.com/Sqube-Groups/ludo)** 1.5.1 | Classic Ludo against the computer or with friends on one phone. Works without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/ludo-1.5.1/ludo-1.5.1.apk) (0.9 MB) |
 | <img src="icons/pagade.png" width="56" alt=""> | **[Pagade](https://github.com/Sqube-Groups/pagade)** 1.2.1 | Four traditional Indian board games in 11 languages. Work without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/pagade-1.2.1/pagade-1.2.1.apk) (4.6 MB) |
 | <img src="icons/ispit.png" width="56" alt=""> | **[Ispit](https://ispit.sqube.in)** 1.0 | Family rummy online: Secret 7, Open Card and Rummy 13, with talking and a score counter, in 11 languages | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/ispit-1.0/ispit-1.0.apk) (0.1 MB) |
+| <img src="icons/lekka.png" width="56" alt=""> | **[Lekka](https://github.com/Sqube-Groups/Lekka)** 1.0 | Attendance and wages for daily and monthly workers, with slips to send, in 11 languages. Works without internet | [**Download**](https://github.com/Sqube-Groups/apps/releases/download/lekka-1.0/lekka-1.0.apk) (0.3 MB) |
 
 ## How to install
 
@@ -39,4 +40,5 @@ SHA-256 of each file:
 cd4d31557fc88699140cd4d2552060e62219adc56a69d708499ecea1d67e1fc2  ludo-1.5.1.apk
 7826b12bac283257bc6c084d827785c0c13fe20c156a97ed7fb1f4a25b0a6d24  pagade-1.2.1.apk
 27aac687ab511e1ef955c33d22c3ae491a618ba89087d1e97d6cd1f71e5a23ff  ispit-1.0.apk
+d6bb0dbaf9b113599364851dda1114687fb58a383f50e80e21cc8714b094d313  lekka-1.0.apk
 ```
