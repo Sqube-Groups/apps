@@ -1,0 +1,65 @@
+{
+  "dhruva": {
+    "certificate": "086af85b3acbb8c98369acfff33579a783da3173d2f4fe8447bef13cb9845272",
+    "code": 1,
+    "package": "com.sqube.dhruva",
+    "sha256": "1c9a931ab186511d9f49516a5190d08c2d346feae9b39f379574f8edbf0f46ac",
+    "version": "1.0"
+  },
+  "formready": {
+    "certificate": "92d4ff98cf373c91878d30d1c68f1db990ca98ffdc29ec1f09e328c8222e9cbb",
+    "code": 1,
+    "package": "com.sqube.formready",
+    "sha256": "5c8954f85b48ce9e3cde5821d1793ec3c84476666ac131189b621449e30236d6",
+    "version": "1.0"
+  },
+  "ispit": {
+    "certificate": "cebba51aee2a53a016cc36097aa0e86be753862641f20100247fc3a359a2088e",
+    "code": 2,
+    "package": "com.sqube.ispit",
+    "sha256": "27aac687ab511e1ef955c33d22c3ae491a618ba89087d1e97d6cd1f71e5a23ff",
+    "version": "1.0"
+  },
+  "lekka": {
+    "certificate": "0d62d672611e2411c4fb9050017708133e7b03d40105e81799994020d613cafa",
+    "code": 1,
+    "package": "com.sqube.lekka",
+    "sha256": "d6bb0dbaf9b113599364851dda1114687fb58a383f50e80e21cc8714b094d313",
+    "version": "1.0"
+  },
+  "ludo": {
+    "certificate": "b424aab8f2b1db42e92007256f2db61732380b5290328bec52f4d4c7cab98b6c",
+    "code": 7,
+    "package": "com.sqube.ludo",
+    "sha256": "cd4d31557fc88699140cd4d2552060e62219adc56a69d708499ecea1d67e1fc2",
+    "version": "1.5.1"
+  },
+  "mock-location": {
+    "certificate": "25d841c2ac96bfd436967b24196127b558a62f756efebbc778314e338142dafb",
+    "code": 2,
+    "package": "com.sqube.mocklocation",
+    "sha256": "37ca250439b00b4ff7a3c4f4a64afbe68875668a733632b4bbf12e33dbfd8bff",
+    "version": "1.1"
+  },
+  "pagade": {
+    "certificate": "de37ec19a27321092af31cc1d45ca2c4e9dd7a0690cf293751809fb694850390",
+    "code": 4,
+    "package": "com.sqube.pagade",
+    "sha256": "7826b12bac283257bc6c084d827785c0c13fe20c156a97ed7fb1f4a25b0a6d24",
+    "version": "1.2.1"
+  },
+  "reach-alarm": {
+    "certificate": "3ab91a0a92105912fb101fd1373758c70cc59ffae5caf792109274ba8c0a5884",
+    "code": 3,
+    "package": "com.sqube.reachalarm",
+    "sha256": "79717aa53cbac8997e8b76c53c002fa3880fa302e1d38b0a08a1d4b53dd92560",
+    "version": "1.2"
+  },
+  "sthala": {
+    "certificate": "c0ee95bf2990c4542727b1d57d184d8a2fd5eb7d78ab3fabe405fd83025613bf",
+    "code": 2,
+    "package": "com.sqube.sthala",
+    "sha256": "2ed0dcb46af287cfa3f557f4fab6b821249ed0999b357ebc746188f3fcbac397",
+    "version": "1.1"
+  }
+}

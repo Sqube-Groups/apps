@@ -1,0 +1,25 @@
+name: Publish signed Android download
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: App slug from the reviewed android.json
+        type: string
+        required: true
+permissions:
+  contents: write
+concurrency: android-downloads
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Sqube-Groups/apps'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check signature, package, version and SHA-256 before publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APP: ${{ inputs.app }}
+        run: python3 release.py "$APP"
